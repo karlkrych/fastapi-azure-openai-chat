@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    # Wczytuje zmienne z pliku .env (skopiuj z .env.example i uzupelnij)
+    env_file:
+      - .env
